@@ -1,0 +1,34 @@
+The preliminary literature scan follows the sequence of moving from a general topic and context to a focused research problem. It is not treated as the full Chapter 2 literature review. Its purpose is to identify current approaches, recurring terminology, study types, key findings, and the limitations or missing links that justify the proposed study. The initial scan contains 13 sources: standards and technical reports, broad energy-harvesting reviews, RF-specific reviews, a component-level experimental study, and studies addressing batteryless scheduling and communication.
+
+The principal search terms include \emph{ambient RF energy harvesting}, \emph{RF energy harvesting for IoT}, \emph{Ambient IoT}, \emph{batteryless IoT}, \emph{battery-light IoT}, \emph{rectenna}, \emph{low-power sensing}, \emph{energy-aware scheduling}, and \emph{batteryless LoRaWAN}. The preliminary search uses Google Scholar for broad discovery and domain-specific sources such as IEEE Xplore, ScienceDirect, SpringerLink, Wiley Online Library, IOPscience, Nature Portfolio, and standards repositories. The main publication period is 2020--2026, while older foundational studies are retained when needed to explain established concepts.
+
+For every included source, the study will record the reference, context, method or source type, main contribution, key findings, limitations or missing elements, relevance to this research, and the technical values needed for feasibility assessment. The additional technical fields are received RF power, RF-to-DC efficiency, storage capacity, cold-start threshold, sensing interval, communication interval, and average and peak load demand.
+
+\begin{table}[H]
+\caption{Preliminary Evidence Map from the 13-Source Fast Literature Scan}
+\label{tab:scan}
+\centering
+\tiny
+\renewcommand{\arraystretch}{1.13}
+\begin{tabularx}{\dimexpr\textwidth-4pt\relax}{@{}M{0.55cm} M{2.15cm} M{2.2cm} L L@{}}
+\toprule
+\textbf{Ref.} & \textbf{Context / source type} & \textbf{Method or focus} & \textbf{Main contribution to the study} & \textbf{What remains missing / relevance to the gap} \\
+\midrule
+\cite{b1} & International standardization & Requirements and use cases & Defines Ambient IoT requirements and use-case context. & Does not alone provide an application-level RF energy-budget assessment. \\
+\cite{b2} & Sustainable IoT & Review of harvesting techniques & Positions energy harvesting as a sustainability strategy for IoT. & Broad coverage requires RF-specific and workload-specific analysis. \\
+\cite{b3} & 5G / Ambient IoT standardization & Service requirements & Establishes current service requirements for ambient-power-enabled IoT. & Requirements must still be mapped to practical harvesting and load constraints. \\
+\cite{b4} & Micro-energy harvesting for IoT & Review and future opportunities & Summarizes micro-energy sources, opportunities, and limitations. & Does not provide one RF-specific application-classification framework. \\
+\cite{b5} & RF energy harvesting & Recent review & Covers progress, applications, and sustainability benefits. & Component and application findings need integration with actual IoT duty cycles. \\
+\cite{b6} & RF energy-harvesting techniques & Review & Identifies applications, developments, challenges, and opportunities. & Broad challenge lists do not directly determine whether a target workload is feasible. \\
+\cite{b7} & RF receiving chain & Systematic review & Organizes evidence on antennas, matching circuits, and rectifiers. & Concentrates on conversion-chain components rather than end-to-end IoT operation. \\
+\cite{b8} & RF-harvesting antenna & Experimental component study & Demonstrates a wideband antenna design relevant to RF energy capture. & A successful component does not by itself validate storage, cold-start, or workload feasibility. \\
+\cite{b9} & Batteryless sensing, Industry 4.0, and IoT & RF-specific review & Connects RF harvesting to wireless sensing and IoT applications. & Further application-aware comparison across representative scenarios is needed. \\
+\cite{b10} & Ambient energy for IoT & Cross-source review & Compares ambient power options and their role in IoT. & RF-specific feasibility requires more detailed conversion and load analysis. \\
+\cite{b11} & Energy-harvesting sensor nodes & Foundational survey & Provides established concepts for harvested-energy sensor-node design. & Older evidence must be updated using current devices, standards, and communication patterns. \\
+\cite{b12} & Batteryless IoT task execution & Scheduler design and evaluation & Shows the importance of energy-aware scheduling, thresholds, and task timing. & Scheduling evidence should be integrated with RF-specific input constraints and scenario selection. \\
+\cite{b13} & Batteryless LoRaWAN & Modeling and characterization & Relates harvested energy, storage, and communication behavior in a low-rate scenario. & A broader framework is needed to compare LoRaWAN with other IoT application classes. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The scan indicates two complementary bodies of work. One body emphasizes RF capture and conversion components; another emphasizes energy-aware tasks, storage, and intermittent communication. The limited integration between these bodies provides the foundation for the research problem.

@@ -1,0 +1,31 @@
+The proposed framework contains six linked assessment blocks:
+\begin{enumerate}
+    \item \textbf{Ambient RF environment:} frequency bands, received power, variability, distance, and transmitter activity.
+    \item \textbf{RF-to-DC conversion chain:} antenna, impedance matching, rectifier or rectenna, conversion efficiency, and operating range.
+    \item \textbf{Energy storage and startup:} capacitor or hybrid storage, leakage, cold-start threshold, and minimum operating voltage.
+    \item \textbf{Device workload:} sensing, computation, communication, active duration, sleep consumption, average demand, and peak demand.
+    \item \textbf{Timing and scheduling:} duty cycle, energy accumulation time, wake-up policy, reporting interval, and energy-aware task scheduling.
+    \item \textbf{Decision and guidance:} classification, required conditions, limiting factors, design adjustments, and confidence based on evidence completeness.
+\end{enumerate}
+
+\begin{table}[H]
+\caption{Representative Scenarios for Framework Application}
+\label{tab:scenario}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\dimexpr\textwidth-4pt\relax}{@{}M{1.85cm} M{1.35cm} L@{}}
+\toprule
+\textbf{Scenario} & \textbf{Initial expectation} & \textbf{Reason to evaluate} \\
+\midrule
+Passive identification or tagging & High & Very low data and intermittent operation may match limited harvested energy. \\
+Intermittent environmental sensing & High & Long accumulation periods and delayed reporting may be acceptable. \\
+Battery-light industrial monitoring & Conditional & Feasibility depends on RF infrastructure, storage, and duty cycle. \\
+Low-rate LoRaWAN reporting & Conditional & Transmission bursts require careful storage and reporting intervals. \\
+Continuous or real-time sensing & Low & Continuous demand and latency constraints may exceed ambient RF capability. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The expectations in Table~\ref{tab:scenario} are preliminary and will not be treated as final findings. Final classifications will be assigned only after the evidence matrix and framework have been applied.

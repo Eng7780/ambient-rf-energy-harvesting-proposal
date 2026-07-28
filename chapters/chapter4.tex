@@ -1,0 +1,33 @@
+\proposalchapter{Proposed Feasibility Framework}
+
+\section{Overview}
+The proposed framework integrates environmental RF input, conversion performance, energy storage and startup, device workload, timing and scheduling, and evidence-based decision rules. It is intended to support consistent comparison of representative IoT scenarios.
+
+\input{chapters/sections/proposed_feasibility_assessment_framework}
+
+\section{Framework Workflow}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  node distance=6mm and 7mm,
+  box/.style={draw=SUdarkblue,rounded corners=2pt,fill=SUcyan!35,minimum width=6.2cm,minimum height=1cm,align=center,font=\small\bfseries},
+  arrow/.style={-{Latex[length=2.4mm]},thick,draw=SUdarkblue}
+]
+\node[box] (a) {Ambient RF Environment\\Received power, frequency, variability};
+\node[box,below=of a] (b) {RF-to-DC Conversion Chain\\Antenna, matching, rectifier, efficiency};
+\node[box,below=of b] (c) {Storage and Startup\\Capacity, leakage, cold-start, minimum voltage};
+\node[box,below=of c] (d) {Device Workload\\Sensing, computation, communication, peak demand};
+\node[box,below=of d] (e) {Timing and Scheduling\\Duty cycle, accumulation time, reporting interval};
+\node[box,below=of e,fill=SUgreen!55] (f) {Decision and Design Guidance\\Feasible / Conditional / Unsuitable / Indeterminate};
+\draw[arrow] (a)--(b);\draw[arrow] (b)--(c);\draw[arrow] (c)--(d);\draw[arrow] (d)--(e);\draw[arrow] (e)--(f);
+\end{tikzpicture}
+\caption{Proposed ambient RF energy-harvesting feasibility-assessment workflow.}
+\label{fig:framework}
+\end{figure}
+
+\section{Expected Contributions}
+\input{chapters/sections/expected_contributions}
+
+\clearpage
+\section{Proposal Conclusion}
+\input{chapters/sections/conclusion}
