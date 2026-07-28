@@ -1,16 +1,16 @@
-\subsection{Research Design}
-The study will use a qualitative analytical and framework-development design based on structured document analysis and comparative technical assessment. It will not collect data from human participants. The research process consists of document selection, evidence extraction, thematic and technical synthesis, framework construction, scenario application, and evaluation.
+\subsection{Design of Research}
+The research will employ a qualitative analytical approach and framework development design, which is grounded on structured document analysis and comparative technical assessment. Human subjects will not be involved in the research data collection process. The research process will include the following stages: document selection, evidence extraction, thematic and technical synthesis, framework development, scenario application, and evaluation.
 
 \subsection{Document Population and Sampling}
-The document population includes scholarly and standards-based publications related to ambient RF harvesting and low-power IoT. Purposive sampling will be used to select sources that contribute directly to at least one framework factor or representative scenario. Sources will be included when they provide conceptual, experimental, modeling, standardization, or system-level evidence relevant to ambient RF availability, conversion, storage, cold start, scheduling, communication, or load demand. Sources will be excluded when they are only loosely related to low-power IoT, provide no technically relevant evidence, or discuss RF harvesting without sufficient relevance to feasibility assessment.
+Document population for the research will include academic and standards documents on ambient RF harvesting and low-power IoT. Purposeful sampling will be employed in order to select the documents that have direct contribution to any framework factor or representative scenario. Documents will be selected if they provide conceptual, experimental, modeling, standardization, or systems evidence related to ambient RF availability, conversion, storage, cold start, scheduling, communication, or load demand. The documents will be excluded if they do not have direct relation to low-power IoT, lack technical evidence, or provide information about RF harvesting with low relevance to feasibility assessment.
 
 \subsection{Data Extraction}
-Each source will be entered into a literature-scan and technical-evidence matrix containing: reference; context; method or source type; main contribution; key findings; limitations or missing elements; relevance to this study; received RF power; RF-to-DC efficiency; storage capacity; cold-start threshold; sensing interval; communication interval; and average and peak load demand. Missing values will be recorded as not reported rather than estimated without evidence.
+Every citation will be included in a literature scan and technical evidence matrix, which will include the following items: reference; context; method/source; main contribution; key results; limitations/missing components; relation to current work; RF power; RF-DC efficiency; storage capability; cold start threshold; sensing interval; communication interval; and average/peak load demand.
 
-\subsection{Analysis and Framework Development}
-The qualitative component will identify recurring themes, constraints, application classes, and design strategies. The technical component will compare reported values and operating assumptions. The framework will organize evidence around environmental input, conversion chain, storage and startup, workload demand, power management, and application timing.
+\subsection{Analysis and Framework Design}
+The qualitative analysis will determine common themes, constraints, categories of applications, and design techniques. The technical analysis will involve comparing reported numbers and operational assumptions. The framework will consist of evidence organized by environmental input, conversion chain, energy storage and start-up, load demand, power management, and application timing.
 
-A central operational condition will be the energy balance over an assessment interval $T$:
+A key operational requirement would be the energy balance over an evaluation period of $T$:
 \begin{equation}
 \begin{aligned}
 E_{\mathrm{harv}}(T) \geq {} & E_{\mathrm{sense}}(T) + E_{\mathrm{compute}}(T) \\
@@ -18,18 +18,18 @@ E_{\mathrm{harv}}(T) \geq {} & E_{\mathrm{sense}}(T) + E_{\mathrm{compute}}(T) \
 \end{aligned}
 \label{eq:energy_balance}
 \end{equation}
-Here, $E_{\mathrm{harv}}(T)$ is usable DC energy after conversion. A favorable balance is not sufficient unless the storage element and power-management system also satisfy cold-start, minimum-voltage, and peak-power requirements.
+$E_{\mathrm{harv}}(T)$ is the usable energy in DC after conversion. A positive balance is not enough without the storage and power management unit meeting the cold start, minimum voltage, and maximum power needs.
 
-\subsection{Scenario Application and Evaluation}
-The framework will be applied consistently to five representative scenarios. Each classification must identify the evidence used, the assumptions made, the factors that support or weaken feasibility, and any required operating restrictions. When the evidence does not support a defensible classification, the result will be reported as indeterminate.
+\subsection{Scenarios' Application and Evaluation}
+The analysis framework shall be consistently applied to five different scenarios. The classification of each scenario should clearly point out the basis for the classification, the assumptions made, the criteria that favor or disfavor feasibility, and the operational constraints needed. If there is no defensible classification from the evidence, the result
 
-The framework will be evaluated using the following indicators:
+The framework will be assessed on the basis of the following criteria:
 \begin{itemize}
-    \item coverage of the principal technical and operational feasibility factors;
-    \item direct alignment with the research questions and objectives;
-    \item traceability from each conclusion to source evidence;
-    \item internal consistency of classification rules across scenarios;
-    \item ability to distinguish feasible, conditionally feasible, unsuitable, and indeterminate cases;
-    \item practical usefulness of the resulting design guidance; and
-    \item realism of assumptions and avoidance of universal battery-replacement claims.
+    \item consideration of the major technical and operational feasibility aspects;
+    \item relevancy to the problem and objectives set forth;
+    \item clear tracing of conclusions back to their supporting evidences;
+    \item consistency in the application of classification principles in different situations;
+    \item possibility to classify situations as feasible, conditionally feasible, not suitable, and unclear;
+    \item usefulness of the design guidance produced; and
+    \item realness of assumptions and absence of universal statements about battery replacement.
 \end{itemize}

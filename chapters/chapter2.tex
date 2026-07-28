@@ -1,19 +1,19 @@
 \proposalchapter{Background and Literature Review}
 
 \section{Overview}
-This chapter establishes the scholarly and technical foundation for evaluating ambient RF energy harvesting in low-power IoT. It introduces the main harvesting chain, summarizes the preliminary fast literature scan, and explains how current evidence leads to the identified application-level feasibility gap.
+This chapter sets the academic and technical background needed to assess ambient RF energy harvesting in low-power IoT devices. It provides an overview of the harvesting process, the results of a fast literature review on the topic, and the current state of research that makes it possible to identify the feasibility gap.
 
 \section{Ambient Energy Harvesting for Low-Power IoT}
-Energy harvesting converts surrounding energy sources into electrical energy that can supplement or replace conventional batteries in selected devices. Solar, thermal, vibration, and RF sources differ in availability, predictability, energy density, conversion requirements, and deployment constraints. For low-power IoT, the suitability of a source depends not only on the presence of energy but also on whether the converted and stored energy can satisfy sensing, computation, communication, startup, and peak-power requirements.
+Energy harvesting involves harnessing energy from various sources in the surroundings and converting it into electrical energy to augment the power available from conventional batteries in certain devices. Energy harvesting from different sources such as solar, thermal, vibration, and RF energy varies in terms of availability, reliability, energy density, energy conversion needs, and practicality of deployment. With respect to IoT, suitability of an energy source is not only about energy availability but also about meeting energy demands of the device.
 
 \section{Ambient RF Energy-Harvesting Architecture}
-A typical ambient RF energy-harvesting system contains a receiving antenna, impedance-matching network, rectifier or rectenna, storage element, and power-management unit. The usable output depends on the received RF power, matching quality, nonlinear rectifier behavior, RF-to-DC efficiency, leakage, cold-start threshold, regulation losses, storage capacity, and the power profile of the target IoT node. These components must therefore be evaluated as an integrated energy chain rather than as isolated blocks.
+An ordinary RF energy harvesting module has a receiving antenna, an impedance matching circuit, a rectifier/rectenna, energy storage, and a power management module. The amount of energy that is useful is a function of the received power, the degree of matching, the behavior of the non-linear rectifier, the RF to DC efficiency, the leakage, the cold start power, losses during regulation, the storage capability, and the power characteristics of the target IoT device.
 
 \section{Preliminary Fast Literature Scan}
 \input{chapters/sections/preliminary_fast_literature_scan}
 
 \section{Research Gap Synthesis}
-The reviewed literature demonstrates meaningful progress in RF capture, antenna and rectenna design, batteryless scheduling, and low-rate communication. However, component-level studies, scheduling studies, and application reports often use different assumptions and report different subsets of the parameters needed for an end-to-end energy assessment. The unresolved gap is the lack of a structured and traceable process that converts this fragmented evidence into application-level feasibility decisions for representative low-power IoT workloads.
+The current literature shows progress in the area of RF capture, antenna, rectenna designs, batteryless scheduling, and low data rate communications. However, component-level experiments, scheduling research, and applications do not make the same assumptions and present different subsets of the parameters required to conduct an energy evaluation at the end-to-end application level. The open issue is a structured approach to link this information and determine if an application is feasible or not.
 
 \section{Summary}
-The literature supports ambient RF harvesting as a credible enabling technology for selected intermittent and ultra-low-power applications, while simultaneously showing that practical feasibility is constrained by environmental variability, conversion losses, startup conditions, storage, scheduling, and workload demand. These observations motivate the methodology presented in the next chapter.
+Literature indicates ambient RF energy harvesting to be a plausible technology for enabling applications in some cases, whereas at the same time indicating that the practical viability of the technology is limited by environmental variations, loss of energy during conversion, start-up condition, energy storage, scheduling, and workload requirements. This forms the basis of the approach discussed in the following chapter.
